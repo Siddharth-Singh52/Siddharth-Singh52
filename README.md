@@ -76,17 +76,17 @@ I enjoy solving real-world problems through software, with a strong interest in 
 - Hack2Skill
 - NextGen Product Management Championship
 
----
+## 📈 GitHub Statistics
 
-# 📈 GitHub Statistics
+<p align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Siddharth-Singh52&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true" />
 
-<img height="170em" src="https://github-readme-stats.vercel.app/api?username=Siddharth-Singh52&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true"/>
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Siddharth-Singh52&layout=compact&theme=tokyonight&hide_border=true" />
+</p>
 
-<img height="170em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Siddharth-Singh52&layout=compact&theme=tokyonight&hide_border=true"/>
-
-<img src="https://streak-stats.demolab.com?user=Siddharth-Singh52&theme=tokyonight&hide_border=true"/>
-
----
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=Siddharth-Singh52&theme=tokyonight&hide_border=true" />
+</p>
 
 # 💻 LeetCode
 
