@@ -1,4 +1,4 @@
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e3a8a,100:06b6d4&height=230&section=header&text=Siddharth%20Singh&fontSize=52&fontColor=ffffff&animation=fadeIn&desc=Full%20Stack%20Developer%20|%20Java%20Developer%20|%20MERN%20Stack&descAlignY=58"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e3a8a,100:06b6d4&height=260&section=header&text=Siddharth%20Singh&fontSize=56&fontColor=ffffff&fontAlignY=36&desc=Full%20Stack%20Developer%20|%20Java%20Developer%20|%20MERN%20Stack&descAlignY=60&descSize=20&animation=fadeIn"/>
 
 <div align="center">
 
@@ -80,15 +80,11 @@ I enjoy solving real-world problems through software, with a strong interest in 
 
 # 📈 GitHub Statistics
 
-<div align="center">
+<img height="170em" src="https://github-readme-stats.vercel.app/api?username=Siddharth-Singh52&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true"/>
 
-![](https://github-readme-stats.vercel.app/api?username=Siddharth-Singh52&show_icons=true&theme=tokyonight&hide_border=true)
+<img height="170em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Siddharth-Singh52&layout=compact&theme=tokyonight&hide_border=true"/>
 
-![](https://github-readme-streak-stats.herokuapp.com/?user=Siddharth-Singh52&theme=tokyonight&hide_border=true)
-
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=Siddharth-Singh52&layout=compact&theme=tokyonight&hide_border=true)
-
-</div>
+<img src="https://streak-stats.demolab.com?user=Siddharth-Singh52&theme=tokyonight&hide_border=true"/>
 
 ---
 
@@ -107,10 +103,6 @@ I enjoy solving real-world problems through software, with a strong interest in 
 ![](https://github-readme-activity-graph.vercel.app/graph?username=Siddharth-Singh52&theme=tokyo-night&hide_border=true)
 
 ---
-
-# 🏆 GitHub Trophies
-
-![](https://github-profile-trophy.vercel.app/?username=Siddharth-Singh52&theme=tokyonight&no-frame=true&no-bg=true&margin-w=8)
 
 ---
 
