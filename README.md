@@ -7,8 +7,6 @@
 [![LeetCode](https://img.shields.io/badge/LeetCode-Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/isiddharth52/)
 [![Gmail](https://img.shields.io/badge/Gmail-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:siddhar4838@gmail.com)
 
-![](https://komarev.com/ghpvc/?username=Siddharth-Singh52&style=for-the-badge&color=0e75b6)
-
 </div>
 
 <div align="center">
